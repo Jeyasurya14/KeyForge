@@ -1,0 +1,24 @@
+{
+  "name": "@keyforge/auth",
+  "type": "module",
+  "exports": {
+    ".": {
+      "default": "./src/index.ts"
+    },
+    "./*": {
+      "default": "./src/*.ts"
+    }
+  },
+  "scripts": {},
+  "dependencies": {
+    "@keyforge/db": "workspace:*",
+    "@keyforge/env": "workspace:*",
+    "better-auth": "catalog:",
+    "dotenv": "catalog:",
+    "zod": "catalog:"
+  },
+  "devDependencies": {
+    "@keyforge/config": "workspace:*",
+    "typescript": "^5"
+  }
+}
