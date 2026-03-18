@@ -13,8 +13,14 @@ const requireAuth = o.middleware(async ({ context, next }) => {
   return next({
     context: {
       session: context.session,
+      requestMeta: context.requestMeta,
     },
   });
 });
 
 export const protectedProcedure = publicProcedure.use(requireAuth);
+
+export type AuthenticatedContext = {
+  session: NonNullable<Context["session"]>;
+  requestMeta: Context["requestMeta"];
+};

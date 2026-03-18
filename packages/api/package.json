@@ -7,6 +7,15 @@
     },
     "./*": {
       "default": "./src/*.ts"
+    },
+    "./routers/*": {
+      "default": "./src/routers/*.ts"
+    },
+    "./services/*": {
+      "default": "./src/services/*.ts"
+    },
+    "./clients/*": {
+      "default": "./src/clients/*.ts"
     }
   },
   "scripts": {},
@@ -18,7 +27,11 @@
     "@orpc/openapi": "catalog:",
     "@orpc/server": "catalog:",
     "@orpc/zod": "catalog:",
+    "@upstash/redis": "^1.35.6",
     "dotenv": "catalog:",
+    "drizzle-orm": "^0.45.1",
+    "openai": "^5.12.2",
+    "razorpay": "^2.9.6",
     "zod": "catalog:"
   },
   "devDependencies": {
